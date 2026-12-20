@@ -1,0 +1,5 @@
+raw/
+*.csv
+.env
+venv/
+__pycache__/
